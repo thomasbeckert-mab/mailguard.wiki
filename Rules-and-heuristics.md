@@ -23,7 +23,7 @@ one) and a comment.
 |---|---|---|
 | Exact address | `news@example.com` | the sender address |
 | Domain | `example.com` | the domain and all subdomains |
-| Wildcard | `*@*.xyz` | sender address with `*` / `?` |
+| Wildcard | `*@*.xyz`, `*.xyz` | `*` = any characters, `?` = one character; with `@` the whole address, without `@` the domain |
 | Regex | `^promo[0-9]+@` | sender address, case-insensitive (invalid or overly long patterns are rejected) |
 | Subject | `Gewinnspiel` | subject contains text, or matches a regex |
 | Header | `X-Mailer` contains `MassMail` | any header: contains / regex / wildcard |

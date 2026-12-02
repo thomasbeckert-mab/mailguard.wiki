@@ -1,8 +1,8 @@
 # Troubleshooting
 
-## Container doesn't start / "secret key" error
+## Container doesn't start / "MAILGUARD_SECRET_KEY muss gesetzt sein"
 
-`MAILGUARD_SECRET_KEY` must be set. If you changed it after mailboxes were added, stored credentials and tokens
+`MAILGUARD_SECRET_KEY` must be set, otherwise the app refuses to start. If you changed it after mailboxes were added, stored credentials and tokens
 can't be decrypted anymore – restore the original key, or re-enter the credentials of every mailbox.
 
 ## Port 8080 already in use
